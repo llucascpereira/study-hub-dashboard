@@ -1,0 +1,7 @@
+# Configurações sensíveis locais
+api/config/database.php
+
+# Arquivos de sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/

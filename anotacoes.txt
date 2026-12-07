@@ -1,3 +1,28 @@
+study-hub-dashboard/
+├── api/
+|   ├── auth/
+│   │   ├── login.php             # Autenticação e criação de sessão/token
+│   │   └── register.php          # Cadastro de usuário (password_hash)
+│   ├── config/
+│   │   └── database.php          # Conexão PDO com MySQL
+│   │   └── database.example.php  # Conexão PDO com MySQL (manter o repositório público seguro quando subir as credenciais de produção)
+│   ├── goals/                    # CRUD das metas diárias/semanais/mensais
+│   ├── sessions/                 # CRUD das sessões de estudo (cronômetro/notas)
+│   └── tags/                     # CRUD das matérias/tags
+├── assets/
+│   ├── css/
+|   |   └── style.css
+│   ├── img/
+│   └── js/
+|       └── script.js
+├── database/
+|   └──schema.sql
+├── font/
+├── index.html                    # Tela de Login / Landing
+└── dashboard.html                # Painel principal (Timer, Metas, Gráficos, RPG)
+
+
+
 Parei: 
 
 Forms and Validations
